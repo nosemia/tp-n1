@@ -1,0 +1,18 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int valores[7] = {4, 6, 9, 3, 8, 2, 9};
+
+    valores[4] = valores[4] - 2;
+
+    int guardar = valores[2];
+    valores[2] = valores[5];
+    valores[5] = guardar;
+
+    for(int i = 0; i < 7; i++){
+        cout << valores[i] << " ";
+    }
+
+    return 0;
+}
